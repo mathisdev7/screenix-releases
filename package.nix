@@ -67,11 +67,11 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "screenix-bin";
-  version = "2.1.2";
+  version = "2.1.3";
 
   src = fetchurl {
     url = "https://github.com/mathisdev7/screenix-releases/releases/download/v${finalAttrs.version}/Screenix_${finalAttrs.version}_amd64.deb";
-    sha256 = "51d5a58775ac573361c30f7b1aef6ec878537abff820fe649858e586d467a389";
+    sha256 = "3e7e1ab3d994e0a1957dcb211f4412a0ce7151983b292415597464a14a2c838c";
   };
 
   nativeBuildInputs = [
