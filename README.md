@@ -1,6 +1,8 @@
 # Screenix
 
-Professional screen recorder for Linux with smooth zoom effects, cursor tracking, and real-time compositing.
+Screenix is a Linux screen recorder that adds automatic zooms and smooth cursor motion, composes your camera, and shares recordings as links. Website, docs and free trial: **[screenix.studio](https://screenix.studio)**.
+
+This repository hosts the Screenix release packages. Screenix is not related to screenix.app or screenix.io.
 
 ## Installation
 
